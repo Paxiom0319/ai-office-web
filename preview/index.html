@@ -39,7 +39,13 @@
     </style>
   </head>
   <body>
-    <iframe src="./app-demo.html" title="390px 미리보기"></iframe>
+    <iframe id="phone" src="./app-demo.html" title="390px 미리보기"></iframe>
     <div id="demo-note">390px 미리보기 · 데모 데이터 (실제 로그인·저장 없음)</div>
+    <script>
+      // 캐시 갱신용 쿼리를 iframe 에도 넘긴다
+      if (location.search) {
+        document.getElementById("phone").src = "./app-demo.html" + location.search;
+      }
+    </script>
   </body>
 </html>
