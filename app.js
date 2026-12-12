@@ -692,9 +692,9 @@
 
   function setFeedStatus(items) {
     const pending = items.filter((item) => item.status === "pending").length;
-    $("feed-status").textContent = `마지막 동기화 ${formatClock(state.lastSync)} · 28초마다${
-      pending ? ` · 대기 ${pending}건` : ""
-    }`;
+    const suffix = pending ? ` · 대기 ${pending}` : "";
+    $("feed-status").textContent = `동기화 ${formatClock(state.lastSync)} · 28초${suffix}`;
+    $("feed-status").title = `마지막 동기화 ${formatClock(state.lastSync)} · 28초마다 피드를 확인합니다`;
   }
 
   function tidyScreen() {
