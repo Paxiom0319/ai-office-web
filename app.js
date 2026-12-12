@@ -70,6 +70,9 @@
           renderGoogleFallback();
           return;
         }
+        // 401 → api()가 signOut()으로 로그인 화면과 안내 문구를 이미 띄웠다.
+        initGoogle();
+        return;
       }
     }
     showLogin();

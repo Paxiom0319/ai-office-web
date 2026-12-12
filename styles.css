@@ -217,6 +217,10 @@ textarea {
   min-height: 60vh;
 }
 
+.pane {
+  min-width: 0;
+}
+
 /* ───────────────────────────── 비서실 지시 */
 
 .card {
@@ -658,13 +662,7 @@ textarea {
     display: none;
   }
 
-  .cards,
   .bubble-wrap {
-    max-width: 88%;
-  }
-
-  .msg.mine .bubble-wrap,
-  .msg.theirs .bubble-wrap {
     max-width: 88%;
   }
 
