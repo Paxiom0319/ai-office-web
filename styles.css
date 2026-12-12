@@ -394,6 +394,8 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  height: calc(100dvh - 150px);
+  min-height: 420px;
 }
 
 .chat-toolbar {
@@ -415,10 +417,14 @@ textarea {
 }
 
 .messages {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  min-height: 180px;
   padding: 6px 2px 2px;
 }
 
@@ -606,9 +612,8 @@ textarea {
 }
 
 .composer {
-  position: sticky;
-  bottom: 0;
-  background: linear-gradient(to top, var(--bg) 70%, rgba(246, 246, 244, 0.6));
+  position: static;
+  background: transparent;
   padding: 8px 0 calc(4px + var(--safe-bottom));
 }
 
