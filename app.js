@@ -504,7 +504,7 @@
       ? `자동 회의: ${state.turns}턴 동안 메타 뮤즈와 피클 AI가 번갈아 답합니다. 첫 턴은 ${targetName}부터 시작해요.`
       : `1회 질문: ${targetName}가 한 번만 답합니다. 대상은 '비서실 지시' 탭에서 바꿀 수 있어요.`;
     $("chat-input").placeholder = meeting
-      ? `${state.turns}턴 회의 주제와 내 생각을 적어 주세요`
+      ? `${state.turns}턴 회의 주제를 입력하세요`
       : "한 번 묻고 끝나는 질문을 입력하세요";
   }
 
