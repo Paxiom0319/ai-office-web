@@ -51,7 +51,11 @@
 
   // ───────────────────────────────────────────────────────── 부트
 
+  let booted = false;
+
   async function boot() {
+    if (booted) return;
+    booted = true;
     wireEvents();
     if (!RELAY_URL || !GOOGLE_CLIENT_ID) {
       showLogin(

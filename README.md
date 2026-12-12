@@ -68,5 +68,14 @@ index.html   화면 구조 (로그인 게이트 + 두 탭)
 styles.css   디자인·반응형
 config.js    공개 값 2개
 app.js       인증·폴링·렌더링
+preview/     데모 미리보기 (config 없이 화면만 확인 · 실제 저장 없음)
 .nojekyll    GitHub Pages Jekyll 비활성화
 ```
+
+## 화면 먼저 보기 (값을 넣기 전)
+
+`preview/` 는 실제 `styles.css`·`app.js` 를 그대로 쓰고 fetch 만 가짜 응답으로 바꾸는 데모입니다.
+로그인·서버 호출·저장이 없어서, config 값 4개를 넣기 전에 화면 모양을 확인할 때 씁니다.
+
+- 390px 휴대폰 프레임: `https://<사용자>.github.io/ai-office-web/preview/`
+- 데모 화면만: `https://<사용자>.github.io/ai-office-web/preview/app-demo.html`

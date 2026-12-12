@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>AI 비서실 · 디자인 미리보기(데모)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #111;
+      }
+      #demo-note {
+        position: fixed;
+        z-index: 10;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 10px;
+        background: #111;
+        color: #fff;
+        font: 12px/1.4 -apple-system, "Apple SD Gothic Neo", sans-serif;
+        padding: 6px 12px;
+        border-radius: 999px;
+        opacity: 0.9;
+        white-space: nowrap;
+      }
+      iframe {
+        display: block;
+        width: 390px;
+        height: 844px;
+        border: 0;
+        margin: 0 auto;
+        background: #f6f6f4;
+      }
+      body {
+        padding: 24px 0 48px;
+      }
+    </style>
+  </head>
+  <body>
+    <iframe src="./app-demo.html" title="390px 미리보기"></iframe>
+    <div id="demo-note">390px 미리보기 · 데모 데이터 (실제 로그인·저장 없음)</div>
+  </body>
+</html>
