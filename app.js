@@ -625,6 +625,11 @@
     const all = buildChatMessages(state.items);
     const visible = all.filter((message) => !state.hidden.has(message.key));
     $("chat-empty").hidden = visible.length > 0;
+    if (visible.length === 0) {
+      $("chat-empty").textContent = state.hidden.size
+        ? "화면을 정리했습니다. '되돌리기'로 복원할 수 있어요."
+        : "아직 대화가 없습니다. 첫 질문을 보내 보세요.";
+    }
     $("undo-btn").disabled = state.hidden.size === 0;
 
     visible.forEach((message) => {
